@@ -12,7 +12,7 @@ services:
       retries: 5
       start_period: 1s  
     ports:
-       - "5414:5432"
+       - "5470:5432"
     environment:
       POSTGRES_DB: panorama
       POSTGRES_USER: postgres
@@ -22,7 +22,7 @@ services:
   web:
     build: ./web
     ports:
-      - "8087:8000"
+      - "8070:8000"
     links:
       - database
     depends_on:
@@ -48,7 +48,7 @@ services:
   demo:
     build: ./demo
     ports:
-      - "8088:80"
+      - "8071:80"
     volumes:
       - "./demo/html:/var/www/html/demo"
       - "./test_output:/var/www/html/img"

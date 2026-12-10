@@ -57,7 +57,7 @@ DATABASE_OPTIONS = {
         "USER": os.getenv("DATABASE_USER", "panorama"),
         "PASSWORD": os.getenv("DATABASE_PASSWORD", "insecure"),
         "HOST": get_docker_host(),
-        "PORT": "5454",
+        "PORT": "5470",
     },
     LocationKey.override: {
         "ENGINE": "django.contrib.gis.db.backends.postgis",
