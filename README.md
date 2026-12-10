@@ -24,6 +24,9 @@ Of:
 
     docker-compose up -d
 
+De API is via Compose bereikbaar op `http://localhost:8070` en PostgreSQL op
+hostpoort `5470`. Binnen het Compose-netwerk gebruikt PostgreSQL poort `5432`.
+
 Je kunt ook het project lokaal op poort 8087 draaien, maar dat vereist op zijn minst de database-container:
 
     docker-compose up -d database
@@ -41,5 +44,5 @@ Roep de Django-applicatie expliciet aan, en zorg dat OBJECTSTORE_PASSWORD als om
 
 ## Panorama demo lokaal
 
-Op [http://localhost:8088/demo](http://localhost:8088/demo) draaien de equidistante panorama's in Marzipano viewer.
-Op [http://localhost:8088/demo/cubic.html](http://localhost:8088/demo/cubic.html) draaien de kubische projecties van de panorama's in Marzipano viewer.
+Op [http://localhost:8071/demo](http://localhost:8071/demo) draaien de equidistante panorama's in Marzipano viewer.
+Op [http://localhost:8071/demo/cubic.html](http://localhost:8071/demo/cubic.html) draaien de kubische projecties van de panorama's in Marzipano viewer.
